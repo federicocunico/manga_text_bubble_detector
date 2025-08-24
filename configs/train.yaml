@@ -6,6 +6,7 @@ batch: 16
 imgsz: 640
 epochs: 100
 patience: 20
+device: mps  # change to cuda if using a GPU, or cpu if not on Apple Silicon
 
 
 # Optimizer & scheduler
