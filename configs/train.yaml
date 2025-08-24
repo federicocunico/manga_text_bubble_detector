@@ -1,0 +1,45 @@
+# Ultralytics training hyperparameters config
+# You can modify this file and pass it with `--cfg configs/train.yaml`
+
+# Basic settings
+batch: 16
+imgsz: 640
+epochs: 100
+patience: 20
+
+
+# Optimizer & scheduler
+optimizer: AdamW # [SDG, Adam, AdamW]
+lr0: 0.0001 # initial learning rate 1e-4
+lrf: 0.01  # final learning rate = lr0 * lrf
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+
+
+# Augmentations
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+translate: 0.1
+scale: 0.5
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+mosaic: 1.0
+mixup: 0.0
+copy_paste: 0.0
+
+
+# Loss gains
+box: 7.5
+cls: 0.5
+dfl: 1.5
+
+
+# Other
+close_mosaic: 10
+single_cls: False

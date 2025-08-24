@@ -1,0 +1,13 @@
+dataset_name: MangaBubbleDetectionV4
+
+images:
+  train: ./data/MangaBubbleDetection_v4/train
+  val:   ./data/MangaBubbleDetection_v4/valid
+  test:  ./data/MangaBubbleDetection_v4/test
+
+annotations:
+  train: ./data/MangaBubbleDetection_v4/train/_annotations.coco.json
+  val:   ./data/MangaBubbleDetection_v4/valid/_annotations.coco.json
+  test:  ./data/MangaBubbleDetection_v4/test/_annotations.coco.json
+
+# names: [objects]
